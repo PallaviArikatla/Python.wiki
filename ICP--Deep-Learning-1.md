@@ -12,6 +12,7 @@ To implement Deep Learning programming on keras.
 
 * Add more dense layers to the existing layers.
 
+  ![](https://github.com/PallaviArikatla/Python/blob/master/ICP%20DL1/Documentation/1%20output.PNG)
 
 * Addition of more dense layers increases accuracy and decreases loss.
 
@@ -25,6 +26,8 @@ To implement Deep Learning programming on keras.
 
 * Calculate score using the hidden and output layers.
 
+  ![](https://github.com/PallaviArikatla/Python/blob/master/ICP%20DL1/Documentation/2%20output.PNG)
+
 ### QUESTION 3: Normalize the data before feeding the data to the model and check how the normalization change your accuracy.
 
 * Use the same dataset and follow the same procedure as in the question 2.
@@ -32,3 +35,5 @@ To implement Deep Learning programming on keras.
 * Scale the data using standard scalar object and then send it to the train and test. 
 
 * Now calculate the score.
+
+  ![](https://github.com/PallaviArikatla/Python/blob/master/ICP%20DL1/Documentation/3%20output.PNG)
